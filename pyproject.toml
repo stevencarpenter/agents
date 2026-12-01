@@ -33,7 +33,7 @@ dev = [
     "tree-sitter-nix==0.1.0",
     "tree-sitter-ruby==0.23.1",
     "tree-sitter-lua==0.5.0",
-    "tree-sitter-sql==0.3.11",
+    "tree-sitter-sql==0.3.13",
     "tree-sitter-html==0.23.2",
     "tree-sitter-xml==0.7.0",
 ]
