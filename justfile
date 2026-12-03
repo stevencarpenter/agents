@@ -42,6 +42,7 @@ install-cursor:
     uv run python -m agent_registry.cli install --target cursor
 
 check: test validate emit
+    test -f CLAUDE.md && test "$(readlink CLAUDE.md)" = AGENTS.md || { echo "CLAUDE.md must be a symlink to AGENTS.md"; exit 1; }
 
 # Machine-specific routing block (tools/routing/README.md); not part of `check`.
 routing-context:
