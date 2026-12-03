@@ -12,13 +12,17 @@ This repository is the public registry of agent definitions and shared rubrics. 
     just emit-claude      # also emit-codex, emit-opencode, emit-copilot, emit-cursor
     just routing-context  # print the session-start routing block from tools/routing/
 
-CI also runs `uv run --project eval --locked --all-extras python eval/test_dependencies.py`.
+CI also runs `uv run --project eval --locked --all-extras python eval/test_dependencies.py`. It is offline and does not call a model API.
+
+`just check` and the eval dependency test each take about 25 seconds with a warm `uv` cache. In a fresh clone or worktree, `uv` creates `.venv` on the first run and needs network access to fetch Python and the `eval/` dependencies. The `justfile` runs recipes under `zsh`. Without `just` or `zsh`, run the steps in `.github/workflows/check.yml` directly.
 
 The root project uses Python 3.14 and `uv`, and has no runtime dependencies. `eval/` is a separate `uv` project on Python 3.12.
 
-`just install` and `just install-<target>` write into live tool configuration: `~/.claude/agents`, `~/.codex/agents`, `~/.config/opencode/agents`, `~/.config/github-copilot`, and `~/.cursor/agents`. Run them only when the user asks. Tests that install or change fixtures use a temporary directory.
+`just install` and `just install-<target>` write into live tool configuration: `~/.claude/agents`, `~/.codex/agents`, `~/.config/opencode/agents`, `~/.config/github-copilot`, and `~/.cursor/agents`. `dfm sync` runs the same installer from `~/projects/agents`. Run these only when the task says to. Tests that install or change fixtures use a temporary directory.
 
-`eval/run_eval.py` calls a paid model API (Anthropic, Bedrock, or Vertex) and costs money. Ask the user before you run it. `eval/HANDOFF.md` has the setup.
+`eval/run_eval.py` calls a paid model API (Anthropic, Bedrock, or Vertex) and costs money. Do not run it unless the task says to. `eval/HANDOFF.md` has the setup.
+
+PR descriptions keep the public-content checklist from `.github/pull_request_template.md`.
 
 ## Layout
 
@@ -26,7 +30,7 @@ The root project uses Python 3.14 and `uv`, and has no runtime dependencies. `ev
 - `skills/<name>/SKILL.md`: shared rubrics. Some have `evals/`, `scripts/`, or `bench/`. `skills/blind-review/` is a standalone skill with scripts.
 - `schema/`: JSON schemas for agent and skill frontmatter.
 - `agent_registry/`: `agents.py` (parse, validate, inline skills), `cli.py` (commands and the sync manifest), and one emitter module per target.
-- `sync-manifest.toml`: on and off toggles for each agent, skill, and hook.
+- `sync-manifest.toml`: on and off toggles for each agent and skill, and for the `session-routing` hook.
 - `tools/routing/`: the routing block generator and `routing-overlay.md`, its hand-written rules. `tools/hooks/`: Claude Code hook scripts.
 - `tests/`: the unittest suite. `tests/challenges/` holds agent challenge fixtures.
 - `eval/`: MLflow A/B evaluation of rubric inlining. `mining/`: read-only queries over `hippo.db`.
