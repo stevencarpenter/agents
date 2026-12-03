@@ -21,6 +21,7 @@ jobs:
 
       - name: Check CLAUDE.md symlinks
         run: |
+          [ -f CLAUDE.md ] && [ "$(readlink CLAUDE.md)" = AGENTS.md ] || { echo "CLAUDE.md must be a symlink to AGENTS.md"; exit 1; }
           git ls-files -z | while IFS= read -r -d '' f; do case "${f##*/}" in CLAUDE.md) [ -f "$f" ] && [ "$(readlink "$f")" = AGENTS.md ] || { echo "$f must be a symlink to AGENTS.md"; exit 1; };; esac; done
 
       - name: Run tests

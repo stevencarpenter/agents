@@ -14,7 +14,7 @@ This repository is the public registry of agent definitions and shared rubrics. 
 
 CI also runs `uv run --project eval --locked --all-extras python eval/test_dependencies.py`. It is offline and does not call a model API.
 
-`just check` and the eval dependency test each take about 25 seconds with a warm `uv` cache. In a fresh clone or worktree, `uv` creates `.venv` on the first run and needs network access to fetch Python and the `eval/` dependencies. The `justfile` runs recipes under `zsh`. Without `just` or `zsh`, run the steps in `.github/workflows/check.yml` directly.
+`just check` and the eval dependency test each take about 25 seconds with a warm `uv` cache. In a fresh clone or worktree, `uv` creates `.venv` on the first run and needs network access to fetch Python, the root `dev` dependency group, and the `eval/` dependencies. The `justfile` runs recipes under `zsh`. Without `just` or `zsh`, run the steps in `.github/workflows/check.yml` directly.
 
 The root project uses Python 3.14 and `uv`, and has no runtime dependencies. `eval/` is a separate `uv` project on Python 3.12.
 
@@ -24,7 +24,7 @@ The root project uses Python 3.14 and `uv`, and has no runtime dependencies. `ev
 
 `mining/mine_hippo.py` reads the owner's live Hippo database by default. Run it only with `--db` set to a fixture database, as `tests/test_mine_hippo.py` does.
 
-PR descriptions keep the public-content checklist from `.github/pull_request_template.md`.
+PR descriptions include the "Public-content check" checklist from `.github/pull_request_template.md`, in addition to any other headings.
 
 ## Layout
 
