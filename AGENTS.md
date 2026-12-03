@@ -18,7 +18,7 @@ The root project uses Python 3.14 and `uv`, and has no runtime dependencies. `ev
 
 `just install` and `just install-<target>` write into live tool configuration: `~/.claude/agents`, `~/.codex/agents`, `~/.config/opencode/agents`, `~/.config/github-copilot`, and `~/.cursor/agents`. Run them only when the user asks. Tests that install or change fixtures use a temporary directory.
 
-`eval/run_eval.py` calls the Anthropic API and costs money. Ask the user before you run it. `eval/HANDOFF.md` has the setup.
+`eval/run_eval.py` calls a paid model API (Anthropic, Bedrock, or Vertex) and costs money. Ask the user before you run it. `eval/HANDOFF.md` has the setup.
 
 ## Layout
 
@@ -33,8 +33,8 @@ The root project uses Python 3.14 and `uv`, and has no runtime dependencies. `ev
 
 ## Rules
 
-- This repository is public. Keep credentials, tokens, customer details, employer-specific agents, and private infrastructure names out of it. The validator rejects only secret-shaped strings and control characters.
-- Keep language agents general and reusable. A product agent can name a public repo layout and its gates. Private deployment details belong in the owner's private configuration.
+- This repository is public. Keep credentials, tokens, customer details, employer-specific agents, and private infrastructure names out of it. The validator does not detect private names or customer details.
+- Keep language agents general and reusable. A product agent can name a public repo layout and its gates. Private deployment details belong in the owner's encrypted local configuration.
 - `build/` is ignored scratch output. Do not commit it.
 - Do not add linters or type checkers because a language rubric mentions them. `just check` is the gate.
 - When a new agent family overlaps an existing one, add a disambiguation rule to `tools/routing/routing-overlay.md`.
