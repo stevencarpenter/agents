@@ -2,7 +2,7 @@
 
 This repository is the public registry of agent definitions and shared rubrics. Each agent is a Claude-native subagent file at `agents/<name>/agent.md`. Each shared rubric is a skill at `skills/<name>/SKILL.md`. The `agent_registry` package validates both trees, inlines the rubrics that an agent names in its `skills:` field, and emits agent files for Claude Code, Codex, OpenCode, Copilot, and Cursor. `README.md` describes the source format, the isolated read-only contract, and `sync-manifest.toml`. Read it before you add or change an agent.
 
-`CLAUDE.md` is a symlink to this file. Edit `AGENTS.md` only. `just check` fails when the symlink is missing or wrong.
+`CLAUDE.md` is a symlink to this file. Edit `AGENTS.md` only. `just check` and CI fail when the symlink is missing or wrong.
 
 ## Commands
 
@@ -22,6 +22,8 @@ The root project uses Python 3.14 and `uv`, and has no runtime dependencies. `ev
 
 `eval/run_eval.py` calls a paid model API (Anthropic, Bedrock, or Vertex) and costs money. Do not run it unless the task says to. `eval/HANDOFF.md` has the setup.
 
+`mining/mine_hippo.py` reads the owner's live Hippo database by default. Run it only with `--db` set to a fixture database, as `tests/test_mine_hippo.py` does.
+
 PR descriptions keep the public-content checklist from `.github/pull_request_template.md`.
 
 ## Layout
@@ -33,7 +35,7 @@ PR descriptions keep the public-content checklist from `.github/pull_request_tem
 - `sync-manifest.toml`: on and off toggles for each agent and skill, and for the `session-routing` hook.
 - `tools/routing/`: the routing block generator and `routing-overlay.md`, its hand-written rules. `tools/hooks/`: Claude Code hook scripts.
 - `tests/`: the unittest suite. `tests/challenges/` holds agent challenge fixtures.
-- `eval/`: MLflow A/B evaluation of rubric inlining. `mining/`: read-only queries over `hippo.db`.
+- `eval/`: MLflow A/B evaluation of rubric inlining. `mining/`: queries over `hippo.db`.
 
 ## Rules
 

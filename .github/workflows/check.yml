@@ -19,6 +19,10 @@ jobs:
         with:
           enable-cache: true
 
+      - name: Check CLAUDE.md symlinks
+        run: |
+          git ls-files -z | while IFS= read -r -d '' f; do case "${f##*/}" in CLAUDE.md) [ -f "$f" ] && [ "$(readlink "$f")" = AGENTS.md ] || { echo "$f must be a symlink to AGENTS.md"; exit 1; };; esac; done
+
       - name: Run tests
         run: uv run python -m unittest discover -s tests
 
