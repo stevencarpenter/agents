@@ -16,13 +16,11 @@ These agents run on `haiku` and are invoked frequently, so every line of their
 prompt is paid on every call. Two things were inflating that cost:
 
 1. **A force-inlined rubric they can't use.** Every agent was required to inline
-   the shared `tool-priority` skill (18 lines). That rubric tells an agent to
-   prefer IDEA/LSP/codegraph, use `Bash` for gates, and split work across
-   sub-teams. But the five ops agents carry a hard `tools:` MCP allowlist that
-   **excludes all of those tools**, so the advice is unreachable. On `Explore`
-   it is worse than unreachable: the rubric says *"use specialized agents or
-   teams,"* which directly contradicts `Explore`'s own brief (*"you are a leaf
-   worker: don't spawn further subagents"*).
+   the shared `tool-priority` skill. That rubric covers codegraph, LSP, `rg`,
+   and when to delegate a subtask. But the five ops agents carry a hard
+   `tools:` MCP allowlist that **excludes all of those tools**, so the advice is
+   unreachable. On `Explore` it is worse than unreachable: advice on delegation
+   contradicts `Explore`'s own brief, which forbids spawning subagents.
 
 2. **No output contract.** Nothing capped output length, so a cheap model would
    wrap bare findings in preamble and "what this means" narration.
