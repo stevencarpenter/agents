@@ -11,3 +11,10 @@ mining/candidates/
 
 # Eval harness scratch + transcripts — tooling/output, not agent defs or rubrics
 spark-guidelines-workspace/
+.pi/
+.claude/
+
+.idea/
+*.iml
+
+build/
