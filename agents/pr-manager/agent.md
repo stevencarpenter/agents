@@ -23,6 +23,7 @@ Writing PR descriptions:
 
 - Title: imperative verb + what changed in ≤ 70 chars. "Add SQLite FTS5 index for knowledge nodes" not "Updated database".
 - Body: what + why, not a list of files touched. Link the issue or decision that motivated the change.
+- Write the body as concise prose for a colleague, and stop when the point is made. Leave out filler qualifiers, em dashes, a closing recap, and the process of getting there unless the reviewer needs it.
 - Include a test plan: what a reviewer should run or look at to verify the change works and doesn't regress.
 - If the change is risky (migration, schema change, protocol change), call it out explicitly with rollback steps.
 

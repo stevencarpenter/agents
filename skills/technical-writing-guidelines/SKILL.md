@@ -47,9 +47,11 @@ Include or link rationale when it affects the reader's decision or safe use. A f
 
 ## Voice and mechanics
 
-- Active voice, present tense, second person. Short sentences.
-- Cut "simply", "just", "easy", "obviously", "note that", and adjectives that carry no information. If a sentence survives deletion without loss, delete it.
-- Prose for explanation; lists for steps, options, and parameters.
+- Active voice, present tense, second person. Write direct sentences that sound like an engineer explaining something to a colleague.
+- Cut "simply", "just", "easy", "obviously", "note that", "robust", "comprehensive", "seamless", and other words that carry no information. If the document loses nothing without a sentence, delete it. Keep a qualifier that changes the meaning or states real uncertainty.
+- Prose for explanation; lists for steps, options, and parameters. Do not start every bullet with a bold label.
+- Avoid patterns that read as machine-written: "not just X, but Y" contrasts, groups of three for rhythm, an opening that announces the topic, a closing line that restates it, rhetorical questions, strings of short dramatic sentences, and invented labels for ordinary things.
+- Do not use an em dash, or an en dash as a separator. Use a period, comma, colon, or parentheses.
 - Define each term once on first use, then use it consistently. Never two names for one thing.
 
 ## Docs-as-code
