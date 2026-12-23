@@ -16,7 +16,7 @@ CI also runs `uv run --project eval --locked --all-extras python eval/test_depen
 
 `just check` and the eval dependency test each take about 25 seconds with a warm `uv` cache. In a fresh clone or worktree, `uv` creates `.venv` on the first run and needs network access to fetch Python, the root `dev` dependency group, and the `eval/` dependencies. The `justfile` runs recipes under `zsh`. Without `just` or `zsh`, run the steps in `.github/workflows/check.yml` directly.
 
-The root project uses Python 3.14 and `uv`, and has no runtime dependencies. `eval/` is a separate `uv` project on Python 3.12.
+The root project uses `uv` and has no runtime dependencies. `eval/` is a separate `uv` project. Each project pins its own Python in a `.python-version` file, and the two differ.
 
 `just install` and `just install-<target>` write into live tool configuration: `~/.claude/agents`, `~/.codex/agents`, `~/.config/opencode/agents`, `~/.config/github-copilot`, and `~/.cursor/agents`. `dfm sync` runs the same installer from `~/projects/agents`. Run these only when the task says to. Tests that install or change fixtures use a temporary directory.
 
