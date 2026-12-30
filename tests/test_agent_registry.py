@@ -723,7 +723,7 @@ Review code with adversarial attention to behavior.
     def test_mechanical_agents_skip_tool_priority(self) -> None:
         """Mechanical leaf agents must NOT inline tool-priority: it is dead weight
         (unreachable under their MCP allowlist) or contradictory (Explore is a leaf
-        worker but tool-priority tells agents to spawn teams). This pins that carve-out
+        worker but tool-priority covers when to delegate). This pins that carve-out
         so the rubric is never silently re-added to a pure pass-through agent."""
         from agent_registry.agents import compose_agent_with_skills
 
