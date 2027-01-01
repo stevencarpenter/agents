@@ -55,7 +55,7 @@ dev = [
     { name = "tree-sitter-java", specifier = "==0.23.5" },
     { name = "tree-sitter-javascript", specifier = "==0.25.0" },
     { name = "tree-sitter-json", specifier = "==0.24.8" },
-    { name = "tree-sitter-kotlin", specifier = "==1.1.0" },
+    { name = "tree-sitter-kotlin", specifier = "==1.2.0" },
     { name = "tree-sitter-lua", specifier = "==0.5.0" },
     { name = "tree-sitter-make", specifier = "==1.1.1" },
     { name = "tree-sitter-nix", specifier = "==0.1.0" },
@@ -267,17 +267,18 @@ wheels = [
 
 [[package]]
 name = "tree-sitter-kotlin"
-version = "1.1.0"
+version = "1.2.0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/58/bb/bdab3665eeca21246130eec79c76e42456cfa72d59606266ecdbf37f9a96/tree_sitter_kotlin-1.1.0.tar.gz", hash = "sha256:322a35bdae75e25ae64dae6027be609c5422fab282084117816c4ebcda6168da", size = 1095728, upload-time = "2025-01-09T19:02:18.492Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/31/54/2a1f6492e4bd60c048466d1edc982bdeeab9ecfe21d3cc13341d04c723eb/tree_sitter_kotlin-1.2.0.tar.gz", hash = "sha256:6582c32f965d4cba937e2402f1f614aa015ca006cf30a8515e1b6ea5b68b2a49", size = 1105149, upload-time = "2026-12-29T11:36:21.242Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/2c/a5/ce5a2ba7b97db8d90c89516674f5c46e2d41503e00dd743ba7aad4661097/tree_sitter_kotlin-1.1.0-cp39-abi3-macosx_10_9_x86_64.whl", hash = "sha256:6cca5ef06d090e8494ac1d9f0aac71ed32207d412766b5df7da00d94334181a2", size = 312883, upload-time = "2025-01-09T19:02:02.931Z" },
-    { url = "https://files.pythonhosted.org/packages/7d/20/66105b6e94d062440955d374e64d030c3173cf4f592f6a6a3c426b3c94d0/tree_sitter_kotlin-1.1.0-cp39-abi3-macosx_11_0_arm64.whl", hash = "sha256:910b41a580dae00d319e555075f3886a41386d1067931b14c7de504eeae3ae2a", size = 337016, upload-time = "2025-01-09T19:02:04.174Z" },
-    { url = "https://files.pythonhosted.org/packages/f7/4c/e1ef38fe412fa9851403fc75a653f2b69bbe1e11e2e7faf219631ebe7e4a/tree_sitter_kotlin-1.1.0-cp39-abi3-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:906e5444ebb01db439cb3ad65913598a4ea957b0e068aa973265926a17eb00e0", size = 359927, upload-time = "2025-01-09T19:02:06.312Z" },
-    { url = "https://files.pythonhosted.org/packages/65/bd/0f3aac45eb88b6b3173ac9c23bc41d8865943cbbe1caaafc001cd1b73c90/tree_sitter_kotlin-1.1.0-cp39-abi3-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:9a92afe24b634cf914c5812af0f5c53184b1c18bdf6ee5505c83afac81f6bf6c", size = 339269, upload-time = "2025-01-09T19:02:08.644Z" },
-    { url = "https://files.pythonhosted.org/packages/08/dc/4944abf3a8bc630262e93e0857bd7044d521995c1f6af50650e4fe1fdde0/tree_sitter_kotlin-1.1.0-cp39-abi3-musllinux_1_2_x86_64.whl", hash = "sha256:5960034a5c5bcc7ccb21dc7a29e4267ac4f0ef37884f39d75695eac7f004deff", size = 328921, upload-time = "2025-01-09T19:02:10.346Z" },
-    { url = "https://files.pythonhosted.org/packages/24/c9/5cca0a44db41224f7f10992450af17ff432c1a336852efb312246d5705e5/tree_sitter_kotlin-1.1.0-cp39-abi3-win_amd64.whl", hash = "sha256:d4d3f330f515ba8b91da04a5335eb9ff3ce071c7b7855958912f2560f6e14976", size = 315933, upload-time = "2025-01-09T19:02:12.637Z" },
-    { url = "https://files.pythonhosted.org/packages/fb/b9/12fa97f63d2b7517c6f5d16938f0c5bfe84d925c652c75ff1c5e29bf6a44/tree_sitter_kotlin-1.1.0-cp39-abi3-win_arm64.whl", hash = "sha256:e030f127a7d07952907adb9070248bd42fb86dc76fd92744727551b50e131ee7", size = 310414, upload-time = "2025-01-09T19:02:16.23Z" },
+    { url = "https://files.pythonhosted.org/packages/d0/0b/f77168c3157f356bac94cabd09609fb85e6c9434f9c196dcc823f33ca217/tree_sitter_kotlin-1.2.0-cp310-abi3-macosx_10_9_x86_64.whl", hash = "sha256:c32d2103c458a99708ed1989f8ef2dff5db17bc10d21e9e3de1cca405a1ac116", size = 315088, upload-time = "2026-12-29T11:36:12.516Z" },
+    { url = "https://files.pythonhosted.org/packages/dd/51/57fcf266442c53ba96e7477941b8e6059798e5097d1f94487c973bf972b2/tree_sitter_kotlin-1.2.0-cp310-abi3-macosx_11_0_arm64.whl", hash = "sha256:3de5f2f83ba35a053f39e3c4cf8cba6c4e92f63b3665cc1462a98da4553e52ca", size = 339906, upload-time = "2026-12-29T11:36:13.885Z" },
+    { url = "https://files.pythonhosted.org/packages/f5/2b/181ccd2cbfa1f1ec4adac9d56e16ff21393b3670a7ba5b6ff2b3ab5816e7/tree_sitter_kotlin-1.2.0-cp310-abi3-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl", hash = "sha256:56905a4f85e6146f14b218c3bba3a59b13ea2b62f54e3d3769016968b3172c5a", size = 333666, upload-time = "2026-12-29T11:36:15.142Z" },
+    { url = "https://files.pythonhosted.org/packages/38/fd/c0cd80634cc0b2e99b3710b3c6e0ff7e9647b36674f13fc2118420cf765d/tree_sitter_kotlin-1.2.0-cp310-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:64089614acbc80f4079a0389110c163e47a7614b93cd279300075f399826d033", size = 329785, upload-time = "2026-12-29T11:36:16.09Z" },
+    { url = "https://files.pythonhosted.org/packages/f7/72/b4e487e6b3b4c65dbceffc297e607a6e1170b170e097f85c4a35ddfd0b96/tree_sitter_kotlin-1.2.0-cp310-abi3-musllinux_1_2_aarch64.whl", hash = "sha256:536fa22456282e5bb0d0a4901ef942dad5458a0ce3eab851bd7ccaf9d32ceb14", size = 329325, upload-time = "2026-12-29T11:36:17.082Z" },
+    { url = "https://files.pythonhosted.org/packages/42/21/93a79cb57f12db8f186c3dcdf3b6b84da7517e99ab93bbe8712b8e0e2260/tree_sitter_kotlin-1.2.0-cp310-abi3-musllinux_1_2_x86_64.whl", hash = "sha256:624d2d533b7148ccc4851a9e2b9817b122649c5e7397feb2a2dd8a05958f0b62", size = 332218, upload-time = "2026-12-29T11:36:18.061Z" },
+    { url = "https://files.pythonhosted.org/packages/46/87/1ac303a9fdbb39f7c1426679ebe5214f701d51a400d61dfc2b74fc718a1e/tree_sitter_kotlin-1.2.0-cp310-abi3-win_amd64.whl", hash = "sha256:35320a9b168c508644e8f0a74022f736ae1f124fa720201a8bb89097b26c6855", size = 315512, upload-time = "2026-12-29T11:36:19.161Z" },
+    { url = "https://files.pythonhosted.org/packages/9c/b3/44fe9d0c18f2d22ed3759cb47855b5ae1c733b290748d76bb2560d458537/tree_sitter_kotlin-1.2.0-cp310-abi3-win_arm64.whl", hash = "sha256:c38a4ab21626628f6e7ec437e59cdea3acedf5a70a61f957f0208bb82acffa64", size = 311629, upload-time = "2026-12-29T11:36:20.158Z" },
 ]
 
 [[package]]
