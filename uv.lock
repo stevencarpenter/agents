@@ -62,7 +62,7 @@ dev = [
     { name = "tree-sitter-python", specifier = "==0.25.0" },
     { name = "tree-sitter-ruby", specifier = "==0.23.1" },
     { name = "tree-sitter-rust", specifier = "==0.24.2" },
-    { name = "tree-sitter-scala", specifier = "==0.26.3" },
+    { name = "tree-sitter-scala", specifier = "==0.26.15" },
     { name = "tree-sitter-sql", specifier = "==0.3.11" },
     { name = "tree-sitter-swift", specifier = "==0.7.4" },
     { name = "tree-sitter-toml", specifier = "==0.7.0" },
@@ -375,18 +375,17 @@ wheels = [
 
 [[package]]
 name = "tree-sitter-scala"
-version = "0.26.3"
+version = "0.26.15"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/eb/6a/a0943e330a926dee64b440dd7957687f8a494fcb77e1df39643324a94ce3/tree_sitter_scala-0.26.3.tar.gz", hash = "sha256:e08b8e81c3e529239a0123d234fdaa34f1e2f1ab67d6034924ec74190a45e5a3", size = 1128168, upload-time = "2026-10-17T19:21:09.729Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/83/c5/fa396ddaef219a2e90413ff927bb13bb307315a5cca9c9efc9b7da628fb8/tree_sitter_scala-0.26.3-cp39-abi3-macosx_10_9_x86_64.whl", hash = "sha256:56bc0d7d57c04051833842e25d881361e0a92160db66f61f4ca8a8f2f90fb7b2", size = 457417, upload-time = "2026-10-17T19:20:59.187Z" },
-    { url = "https://files.pythonhosted.org/packages/87/26/479d44a3bf32cead7db71e06ec1f3ad3b819e3ebe00f3a9293edc77c5732/tree_sitter_scala-0.26.3-cp39-abi3-macosx_11_0_arm64.whl", hash = "sha256:a7dde82ad5060201026ca788e844c430940bfa4a3ff9b28e283ed687349204f4", size = 489581, upload-time = "2026-10-17T19:21:00.802Z" },
-    { url = "https://files.pythonhosted.org/packages/28/b8/5fb08e121d7fdbe372479c6c10adaa5870277c0d17f071c9dc5d42923287/tree_sitter_scala-0.26.3-cp39-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:85c5870037e91fe7c7424141e102f02de312ce66b28025dba26b5019781656fb", size = 509409, upload-time = "2026-10-17T19:21:01.938Z" },
-    { url = "https://files.pythonhosted.org/packages/8c/8f/0e10b6f4f944ef7204c033d3251b1af96707443c001e0d974de5f05ab21d/tree_sitter_scala-0.26.3-cp39-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:a66b803409bb76ae6a03b696969594d3da64bc93af375ddafcdb7c7bcc718cc2", size = 506732, upload-time = "2026-10-17T19:21:03.225Z" },
-    { url = "https://files.pythonhosted.org/packages/b9/4a/4187126a97ff682235e3f6efcca8e9dceaafcb049140a8f2627668cea186/tree_sitter_scala-0.26.3-cp39-abi3-musllinux_1_2_aarch64.whl", hash = "sha256:0a4815be510f6e86938923df4143efaa8f6a62a069329bb20107be1ea94dd5b1", size = 507092, upload-time = "2026-10-17T19:21:04.489Z" },
-    { url = "https://files.pythonhosted.org/packages/89/71/0facc7e19807d6c195d26ad1249b38007f087dea23825446c0c166fee1cc/tree_sitter_scala-0.26.3-cp39-abi3-musllinux_1_2_x86_64.whl", hash = "sha256:050ee0e9336a39b1d53b0d8adb3e6b04c3e65919d5a02983099e441dd63d0f99", size = 504955, upload-time = "2026-10-17T19:21:06.05Z" },
-    { url = "https://files.pythonhosted.org/packages/97/75/94ebf324e4d678eb9425d8d6f8d94808de47cf7b37c6e149cd74a7431956/tree_sitter_scala-0.26.3-cp39-abi3-win_amd64.whl", hash = "sha256:55dfb401aae8904f912c51d8a59671f1807a20a82b9c2b61b6e81121bbca81d0", size = 464877, upload-time = "2026-10-17T19:21:07.253Z" },
-    { url = "https://files.pythonhosted.org/packages/26/17/c893b7201c324e93bb8c1f7963008d5db4d1cc6497842f7bb9188ffb090d/tree_sitter_scala-0.26.3-cp39-abi3-win_arm64.whl", hash = "sha256:94bb60a76c147591f4a94be0c0bb3303e8323b355b55c0a9e1dd4fcdd38883fc", size = 469485, upload-time = "2026-10-17T19:21:08.553Z" },
+    { url = "https://files.pythonhosted.org/packages/52/e6/feeade88cbe340d23f3a3f0bf63e08c59dbf6edad9a3ea39a50b5452f648/tree_sitter_scala-0.26.15-cp39-abi3-macosx_10_9_x86_64.whl", hash = "sha256:1fe5e4d1c026ab1e1d32009ae0d3d0fb292bed660f145eea3c956af4c9e9faf9", size = 532066, upload-time = "2026-12-13T23:52:21.935Z" },
+    { url = "https://files.pythonhosted.org/packages/18/0d/48a6a7f3f2f8b3eb98d6211ae03e1ff8ffc82aeb97e6295639ec08b94cfa/tree_sitter_scala-0.26.15-cp39-abi3-macosx_11_0_arm64.whl", hash = "sha256:3bc7d02093152de79d4dddabc9c962c7e2708a177d922eee07c094c326e66664", size = 570367, upload-time = "2026-12-13T23:52:23.547Z" },
+    { url = "https://files.pythonhosted.org/packages/c5/49/e73733c517396730bc8fa2aa5537d057c217fee31579765e16db946396c7/tree_sitter_scala-0.26.15-cp39-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:9c38186fb389e49ea32cfd29fa21bd3adc4a70187e884e7ac523a72d6e467160", size = 596390, upload-time = "2026-12-13T23:52:24.877Z" },
+    { url = "https://files.pythonhosted.org/packages/0c/ec/c82730a05ac025a54088f038e808036fa853c3ae2585670d3f2b029ab57d/tree_sitter_scala-0.26.15-cp39-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:ec8abf2870550c1358a40aa5e7b31eca3e86fed378790dd5871be0606b06083f", size = 591470, upload-time = "2026-12-13T23:52:26.198Z" },
+    { url = "https://files.pythonhosted.org/packages/b3/52/0d508a7b71d3db6151dafdf346d919503565ef8bc560e5eb78435c09f4c8/tree_sitter_scala-0.26.15-cp39-abi3-musllinux_1_2_aarch64.whl", hash = "sha256:e2acead48fd60bf20fd185f26450fbfd7b3ab02700353ab11e14ec42e63c6470", size = 594334, upload-time = "2026-12-13T23:52:27.347Z" },
+    { url = "https://files.pythonhosted.org/packages/b3/40/6e660b262af37ee582d03b95750239411eaaa8f44c2b58f8cc1ac9582b18/tree_sitter_scala-0.26.15-cp39-abi3-musllinux_1_2_x86_64.whl", hash = "sha256:f828e6e02b0170320b3863bd13b00f16ece24be323ddc067680927940768a907", size = 589344, upload-time = "2026-12-13T23:52:28.389Z" },
+    { url = "https://files.pythonhosted.org/packages/e7/5a/1216d53d9ce9b1aba03912dd15f5317d305251f0860595ea00186c6c9f08/tree_sitter_scala-0.26.15-cp39-abi3-win_amd64.whl", hash = "sha256:39a5bc6fbbf1dce4d90a46c4c25c53e42dc3ef913921c726f1ea309fde60315a", size = 529618, upload-time = "2026-12-13T23:52:29.335Z" },
+    { url = "https://files.pythonhosted.org/packages/ec/6f/a550d3d92cb73ffcd10877e4c7a4fad44b1ab8eb5f6da51d3cb76d05277f/tree_sitter_scala-0.26.15-cp39-abi3-win_arm64.whl", hash = "sha256:7a6702eaa2c896a70a6b3e2554509997728d9f9639c66a84b1f0fd26d5ac5c31", size = 535273, upload-time = "2026-12-13T23:52:30.325Z" },
 ]
 
 [[package]]
